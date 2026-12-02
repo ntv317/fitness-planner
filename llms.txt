@@ -17,7 +17,7 @@
 
 ## Privacy
 - No account, no tracking, no analytics. Data Not Collected (App Store privacy label).
-- Workouts are stored only on the device. The only outbound link is a YouTube search for an exercise's form.
+- Workouts are stored on the device and, with iCloud Sync (version 1.1 and later), in the user's own iCloud account. The only outbound link is a YouTube search for an exercise's form.
 
 ## Pages
 - [Home](https://ntv317.github.io/fitness-planner/): overview, screenshots, FAQ
